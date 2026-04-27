@@ -226,22 +226,18 @@ It is **not** a clinical diagnosis system and should not be used for medical dec
 - Jupyter Notebook
 
 ---
-
 ## Installation
 
-Install the required libraries:
-
-```bash
-pip install tensorflow opencv-python numpy pandas matplotlib scikit-learn
-```
-
-Or use the provided `requirements.txt` file:
+Install the required libraries using:
 
 ```bash
 pip install -r requirements.txt
 ```
 
+The `requirements.txt` file includes TensorFlow, OpenCV, NumPy, Pandas, Matplotlib, and Scikit-learn.
+
 ---
+
 
 ## Dataset Setup
 
